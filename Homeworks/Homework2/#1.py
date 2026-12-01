@@ -7,6 +7,6 @@ def f(n, d=2):
 
 n = int(input())
 if f(n):
-    print("Простое")
+    print("простое")
 else:
-    print("Составное")
+    print("составное")
